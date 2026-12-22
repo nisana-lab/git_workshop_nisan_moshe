@@ -1,1 +1,1 @@
-passing grade: 55
+passing grade: 75
